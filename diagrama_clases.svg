@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="810" viewBox="0 0 1000 810">
+  <style>
+    text { font-family: Arial, sans-serif; fill: #172033; font-size: 14px; }
+    .title { font-size: 18px; font-weight: bold; }
+    .box { fill: #f7f9fc; stroke: #31415f; stroke-width: 2; }
+    .head { fill: #dce8f8; }
+    .line { stroke: #31415f; stroke-width: 2; fill: none; }
+    .dash { stroke-dasharray: 6 5; }
+    .small { font-size: 13px; }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#31415f"/>
+    </marker>
+    <marker id="diamond" markerWidth="12" markerHeight="12" refX="2" refY="6" orient="auto">
+      <path d="M0,6 L6,0 L12,6 L6,12 z" fill="#31415f"/>
+    </marker>
+  </defs>
+
+  <rect class="box" x="350" y="25" width="300" height="170" rx="8"/>
+  <path class="head" d="M358 25 H642 Q650 25 650 33 V65 H350 V33 Q350 25 358 25 Z"/>
+  <text class="title" x="500" y="51" text-anchor="middle">«abstract» Paciente</text>
+  <text class="small" x="370" y="91">- numeroFicha: int</text>
+  <text class="small" x="370" y="112">- nombre, dueno, telefono: String</text>
+  <text class="small" x="370" y="133">- edad: int; peso: double</text>
+  <text class="small" x="370" y="159">+ getEspecie()</text>
+  <text class="small" x="370" y="179">+ calcularValorConsulta()</text>
+
+  <rect class="box" x="65" y="255" width="220" height="120" rx="8"/>
+  <path class="head" d="M73 255 H277 Q285 255 285 263 V295 H65 V263 Q65 255 73 255 Z"/>
+  <text class="title" x="175" y="281" text-anchor="middle">Perro</text>
+  <text class="small" x="85" y="322">+ tarifa base: $25</text>
+  <text class="small" x="85" y="346">+ recargo si peso &gt; 25 kg</text>
+
+  <rect class="box" x="390" y="255" width="220" height="120" rx="8"/>
+  <path class="head" d="M398 255 H602 Q610 255 610 263 V295 H390 V263 Q390 255 398 255 Z"/>
+  <text class="title" x="500" y="281" text-anchor="middle">Gato</text>
+  <text class="small" x="410" y="322">+ tarifa base: $20</text>
+  <text class="small" x="410" y="346">+ sin recargo por peso</text>
+
+  <rect class="box" x="715" y="255" width="220" height="120" rx="8"/>
+  <path class="head" d="M723 255 H927 Q935 255 935 263 V295 H715 V263 Q715 255 723 255 Z"/>
+  <text class="title" x="825" y="281" text-anchor="middle">Conejo</text>
+  <text class="small" x="735" y="322">+ tarifa base: $18</text>
+  <text class="small" x="735" y="346">+ sin recargo por peso</text>
+
+  <path class="line" d="M175 255 L420 195" marker-end="url(#arrow)"/>
+  <path class="line" d="M500 255 L500 195" marker-end="url(#arrow)"/>
+  <path class="line" d="M825 255 L580 195" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="65" y="450" width="350" height="165" rx="8"/>
+  <path class="head" d="M73 450 H407 Q415 450 415 458 V490 H65 V458 Q65 450 73 450 Z"/>
+  <text class="title" x="240" y="476" text-anchor="middle">Clinica</text>
+  <text class="small" x="85" y="516">- pacientes: ArrayList&lt;Paciente&gt;</text>
+  <text class="small" x="85" y="538">- atenciones: Atencion[8]</text>
+  <text class="small" x="85" y="562">+ registrarPaciente(...) [sobrecarga]</text>
+  <text class="small" x="85" y="586">+ atenderPaciente(...), buscarPorDueno(...)</text>
+
+  <rect class="box" x="585" y="450" width="350" height="165" rx="8"/>
+  <path class="head" d="M593 450 H927 Q935 450 935 458 V490 H585 V458 Q585 450 593 450 Z"/>
+  <text class="title" x="760" y="476" text-anchor="middle">Atencion</text>
+  <text class="small" x="605" y="516">- paciente: Paciente</text>
+  <text class="small" x="605" y="538">- horario: String; cantidadVacunas: int</text>
+  <text class="small" x="605" y="562">- valorConsulta, valorVacunas: double</text>
+  <text class="small" x="605" y="586">- total: double</text>
+
+  <path class="line" d="M415 535 L585 535" marker-start="url(#diamond)"/>
+  <text class="small" x="500" y="522" text-anchor="middle">registra</text>
+  <path class="line dash" d="M500 450 L500 395 L500 375" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="65" y="665" width="400" height="110" rx="8"/>
+  <path class="head" d="M73 665 H457 Q465 665 465 673 V705 H65 V673 Q65 665 73 665 Z"/>
+  <text class="title" x="265" y="691" text-anchor="middle">VentanaPrincipal</text>
+  <text class="small" x="85" y="733">Interfaz Swing: pacientes, agenda, cobro y resumen</text>
+  <text class="small" x="85" y="755">- clinica: Clinica</text>
+
+  <rect class="box" x="585" y="665" width="350" height="110" rx="8"/>
+  <path class="head" d="M593 665 H927 Q935 665 935 673 V705 H585 V673 Q585 665 593 665 Z"/>
+  <text class="title" x="760" y="691" text-anchor="middle">Main</text>
+  <text class="small" x="605" y="733">Carga los pacientes de prueba</text>
+  <text class="small" x="605" y="755">y abre la ventana principal</text>
+
+  <path class="line dash" d="M265 665 L265 615" marker-end="url(#arrow)"/>
+  <path class="line dash" d="M585 720 L465 720" marker-end="url(#arrow)"/>
+</svg>
